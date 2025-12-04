@@ -1,0 +1,16 @@
+name: boxdocs
+pods:
+  - name: main-pod
+    public: true
+    size: big
+    containers:
+      - name: main
+        image: main
+        env:
+          - BOX_CLIENT_ID: secrets.BOX_CLIENT_ID
+          - BOX_CLIENT_SECRET: secrets.BOX_CLIENT_SECRET
+          - BOX_ENTERPRISE_ID: secrets.BOX_ENTERPRISE_ID
+          - BOX_FOLDER_PATH: "docs"
+          - MAX_DOCUMENTS: "0"
+          - GITHUB_TOKEN: secrets.GITHUB_TOKEN
+          - GITHUB_REPO: secrets.GITHUB_REPO
